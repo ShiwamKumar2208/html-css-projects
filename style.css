@@ -1,0 +1,24 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+
+    border: 6px dashed aliceblue;
+    border-radius: 2%;
+    margin: 5%; 
+}
+
+.lnk {
+    text-decoration: none;
+    margin: 5%;
+    padding: 10px;
+    background-color: aliceblue;
+}
