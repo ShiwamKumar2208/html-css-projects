@@ -18,7 +18,9 @@
     justify-content: center;
     text-align: center;
 
-    min-height: 100dvh;
+    margin: 2dvh 0;
+
+    min-height: calc(100dvh - 2*2dvh);
     gap: 20px;
 }
 
