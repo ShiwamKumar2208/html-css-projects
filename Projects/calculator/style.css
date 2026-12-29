@@ -102,10 +102,32 @@ button:active {
 }
 
 @media screen and (min-width:992px) {
-    /* .calculator {
-        scale: 1.5;
-        position: relative;
-        top: 0;
-        left: 0;
-    } */
+    .main {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+    }
+
+    .display {
+        width: 90%;
+        margin: 5%;
+    }
+
+    .gridBtns { 
+        gap: 0.25rem; 
+    }
+
+    input {
+        font-size: 20px;
+    }
+
+    button { 
+        font-size: 20px; 
+        height: 50px; 
+    }
+
+    #poweredBy { 
+        padding: 5px; 
+    } 
 }
