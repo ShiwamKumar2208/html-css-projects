@@ -116,6 +116,12 @@ footer {
 .company {
     font-size: 1.2rem;
     font-weight: 550;
+    text-decoration: none;
+    color: var(--primary-color);
+}
+
+.company:hover {
+    color: antiquewhite;
 }
 
 .copyright {
@@ -181,6 +187,32 @@ Cards Container
 #lastLnk {
     color: antiquewhite;
     text-decoration: underline;
-    display: block;
-    margin: 20px 0 10px 40px;
 } 
+
+#lastLnk:hover {
+    text-decoration: none;
+}
+
+.lnMore { 
+    margin: 20px 0 10px 40px;
+}
+
+/*****************
+Media Queries
+*****************/
+
+
+@media screen and (min-width: 992px) {
+    .cards-container { 
+        flex-direction: row;
+        justify-content: space-around;
+    }
+
+    .card {
+        min-width: 28%;
+    }
+
+    .comps {
+        grid-template-columns: repeat(3, 2fr);
+    }
+}
