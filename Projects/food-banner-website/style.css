@@ -1,141 +1,187 @@
+/* ========================================
+   1. IMPORTS
+======================================== */
+
 @import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap");
 
+
+/* ========================================
+   2. CUSTOM PROPERTIES
+======================================== */
+
+:root {
+    --color-primary: #ca0306;
+    --color-text: #000;
+    --color-surface: rgba(255, 255, 255, 0.95);
+
+    --shadow-card: 0 8px 32px rgba(0, 0, 0, 0.1);
+    --radius-card: 15px;
+}
+
+
+/* ========================================
+   3. RESET & BASE STYLES
+======================================== */
+
 * {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
 }
 
 body {
-  font-family: "Inter", sans-serif;
-  font-optical-sizing: auto;
+    font-family: "Inter", sans-serif;
+    font-optical-sizing: auto;
 }
+
+
+/* ========================================
+   4. MAIN LAYOUT
+======================================== */
 
 main {
-  position: relative;
-  height: 100vh;
-  width: 100%;
-  overflow: hidden;  /* for big screen */
+    position: relative;
+    min-height: 100vh;
+    overflow: hidden;
 }
-  
-main .image_container {
-    height: 100%;
-    width: 100%;
-    position: absolute;
-}
-main .image_container img {
-    height: 100%;
-    width: 100%;
-    object-fit: cover;
-} 
 
-main .content {
-    display: flex;
-    height: 100%;
-    width: 100%;
-    justify-content: center;
-    align-items: center;
-}
-main .burger {
+.image-container {
     position: absolute;
+    inset: 0;
+}
+
+.bgImg {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.content {
+    position: relative;
+    display: grid;
+    place-items: center;
+    min-height: 100vh;
+}
+
+.center-content {
+    position: relative;
+    z-index: 1;
+}
+
+
+/* ========================================
+   5. DECORATIVE ELEMENTS
+======================================== */
+
+.content > img {
+    position: absolute;
+    pointer-events: none;
+}
+
+.burger {
     top: 20%;
     left: 12%;
 }
-main .tomato-1 {
-    position: absolute;
+
+.tomato-1 {
     top: 60%;
     left: 10%;
 }
-    
-main .tomato-2 {
-    position: absolute;
+
+.tomato-2 {
     top: 35%;
     right: 15%;
 }
-    
-    
-main .pizza {
-    position: absolute;
+
+.pizza {
     top: 45%;
     right: 10%;
 }
-    
-    
-main .momo {
-    position: absolute;
+
+.momo {
     top: 6%;
     right: 15%;
 }
-    
-    
-main .leaf {
-    position: absolute;
+
+.leaf {
     top: 12%;
     left: 28%;
 }
-    
-main .text-content {
+
+
+/* ========================================
+   6. TYPOGRAPHY
+======================================== */
+
+.text-content {
     display: flex;
     flex-direction: column;
     align-items: center;
     margin-bottom: 60px;
 }
 
-main .text-content h1 {
-    font-size: 64px;
-    line-height: 60px;
+.text-content h1 {
     margin-bottom: 40px;
+    color: var(--color-primary);
+    font-size: 64px;
+    line-height: 1;
     text-align: center;
-    color: #ca0306;
 }
 
-main .text-content p {
-    font-size: 24px;
-    line-height: 32px;
-    font-weight: bold;
-    text-align: center;
-    margin: 0 auto;
+.text-content p {
     max-width: 450px;
-} 
+    margin-inline: auto;
+    font-size: 24px;
+    font-weight: 700;
+    line-height: 32px;
+    text-align: center;
+}
 
-main .info-section {
+
+/* ========================================
+   7. INFORMATION SECTION
+======================================== */
+
+.info-section {
     display: flex;
-    margin-top: 120px;
+    align-items: center;
     justify-content: center;
-    align-items: center;
-    background-color: rgba(255, 255, 255, 0.95);
-    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
     gap: 16px;
+
+    margin-top: 120px;
     padding: 15px;
-    border-radius: 15px;
+
+    background-color: var(--color-surface);
     border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: var(--radius-card);
+    box-shadow: var(--shadow-card);
 }
 
-main .info-section .info-item {
+.info-item {
     display: flex;
     align-items: center;
-    gap: 12px; 
+    gap: 12px;
 }
 
-main .info-section .info-item .info-icon {
-    height: 50px;
+.info-icon {
     width: 50px;
+    height: 50px;
     object-fit: contain;
 }
 
-main .info-section .info-item .info-text {
+.info-text {
     display: flex;
     flex-direction: column;
 }
 
-main .info-section .info-item .info-text .info-number {
+.info-number {
+    color: var(--color-primary);
     font-size: 24px;
-    font-weight: bold;
-    color: #ca0306;
+    font-weight: 700;
 }
 
-main .info-section .info-item .info-text .info-label {
+.info-label {
+    color: var(--color-text);
     font-size: 16px;
-    color: black;
     font-weight: 500;
 }
