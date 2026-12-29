@@ -1,0 +1,48 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #222;
+    font-family: sans-serif;
+    color: #f9f9f9;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 20px;
+    background-color: #202020;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.logo-container {
+    display: flex;
+    align-items: center;
+}
+
+.logo {
+    border-radius: 50%;
+    width: 50px;
+    display: inline-block;
+    height: auto;
+}
+
+.brandName { 
+    font-size: 22px;
+    font-weight: 600;  
+    padding: 10px 15px;
+}
+
+.logo-message {
+    color: black;
+    font-size: 22px;
+    /* font-weight: 600; */
+
+    background-color: #f9f9f9;
+    border-radius: 25px;
+    padding: 10px 15px;
+}
