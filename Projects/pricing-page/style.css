@@ -71,15 +71,13 @@ Hero - Pricing
     text-align: center;
 
     .title {
-        margin: 120px 0 15px 0;
+        margin: 100px 0 15px 0;
     }
 
     .message {
         margin: 15px 25px;
         font-weight: 600; 
-    }
-
-    margin-bottom: 1000px;
+    } 
 }
 
 .title {
@@ -98,6 +96,7 @@ footer {
 }
 
 .testimonial {
+    margin-top: 20px;
     padding: 3rem 2rem;
     text-align: center;
 
@@ -123,3 +122,65 @@ footer {
     margin-top: 10px;
     text-align: center;
 }
+
+/*****************
+Cards Container
+*****************/
+
+.cards-container {
+    display: flex;
+    flex-direction: column;
+}
+
+.card {
+    border: 1px solid rgba(80, 80, 80, 0.25);
+    border-radius: 5px;
+    margin: 30px 20px 10px 20px;
+}
+
+.getBtn {
+    margin: 5px 0;
+    padding: 5px 70px;
+    font: inherit;
+    border-radius: 25px;
+    border: 1px solid rgba(80, 80, 80, 0.25);
+}
+
+.gebtnDiv {
+    display: flex; 
+    justify-content: center; 
+}
+
+.card-title {
+    margin-top: 15px;
+    font-weight: 500;
+    font-size: 22px;
+    text-align: center;
+}
+
+.card-msg {
+    text-align: center;
+}
+
+.price {
+    margin-left: 20px;
+    font-weight: 500;
+    font-size: 22px;
+}
+
+.perMonth {
+    font-weight: 400;
+    font-size: 16px;
+    color: antiquewhite;
+}
+
+.benefits {
+    text-indent: 1.5em;
+} 
+
+#lastLnk {
+    color: antiquewhite;
+    text-decoration: underline;
+    display: block;
+    margin: 20px 0 10px 40px;
+} 
