@@ -91,7 +91,7 @@ button:active {
 
 #poweredBy {
     font-weight: bold;
-    padding: 10px 40px 10px 0;
+    padding: 10px;
     text-align: start;
     color: gray;
 }
