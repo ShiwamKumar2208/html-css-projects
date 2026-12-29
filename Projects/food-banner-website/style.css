@@ -11,6 +11,7 @@
 
 :root {
     --color-primary: #ca0306;
+    --color-primary-shadow: rgba(202, 3, 6, 0.8);
     --color-text: #000;
     --color-surface: rgba(255, 255, 255, 0.95);
 
@@ -60,7 +61,7 @@ main {
     position: relative;
     display: grid;
     place-items: center;
-    min-height: 100vh;
+    min-height: 100vh; 
 }
 
 .center-content {
@@ -118,14 +119,14 @@ main {
     flex-direction: column;
     align-items: center;
     margin-bottom: 60px;
+    text-align: center;
 }
 
 .text-content h1 {
     margin-bottom: 40px;
     color: var(--color-primary);
     font-size: 64px;
-    line-height: 1;
-    text-align: center;
+    line-height: 1; 
 }
 
 .text-content p {
@@ -133,8 +134,7 @@ main {
     margin-inline: auto;
     font-size: 24px;
     font-weight: 700;
-    line-height: 32px;
-    text-align: center;
+    line-height: 32px; 
 }
 
 
@@ -184,4 +184,65 @@ main {
     color: var(--color-text);
     font-size: 16px;
     font-weight: 500;
+}
+
+/* ========================================
+   8. MEDIA QUERIES
+======================================== */
+
+/* Extra small devices (phones, 600px and down) */
+@media only screen and (max-width: 600px) {
+    .text-content h1 {
+        margin-bottom: 40px; 
+        font-size: 32px;
+        line-height: 0.8; 
+        text-shadow: 1px 1px 1px var(--color-primary-shadow);
+    }
+
+    .text-content p {
+        max-width: 300px; 
+        font-size: 24px;
+        text-shadow: 1px 1px 1px rgba(0, 0, 0, 0.8);
+    }
+
+    .content > img {
+        position: absolute;
+        pointer-events: none;
+    }
+
+    .burger {
+        top: 28%;
+        left: -20%;
+        scale: 0.4;
+    }
+
+    .tomato-1 {
+        top: 60%;
+        left: 10%;
+    }
+
+    .tomato-2 {
+        top: 35%;
+        right: 15%;
+    }
+
+    .pizza {
+        bottom: 100%;
+        right: -10%;
+    }
+
+    .momo {
+        top: -8%;
+        right: -20%;
+        rotate: 20deg;
+    }
+
+    .leaf {
+        top: 6%;
+        left: 8%;
+    }
+
+    .info-section {
+        flex-direction: column;
+    }
 }
