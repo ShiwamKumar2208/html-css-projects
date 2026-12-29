@@ -51,13 +51,6 @@ input {
     
 }
 
-.poweredBy {
-    font-weight: bold;
-    position: absolute;
-    bottom: 80px;
-    left: 20px;
-}
-
 button {
     font: inherit;
     font-size: 28px;
@@ -68,12 +61,39 @@ button {
     background-color: aliceblue;
 }
 
+button:hover, button:focus {
+    color: grey;
+    background-color: white;
+}
+
+button:active {
+  transform: scale(0.95);
+  filter: brightness(0.8);
+}
+
 .greyBtn {
     background-color: grey;
 }
 
+.greyBtn:hover, .greyBtn:focus {
+    color: grey;
+    background-color: white;
+}
+
 .ylwBtn {
     background-color: wheat;
+}
+
+.ylwBtn:hover, .ylwBtn:focus {
+    color: wheat;
+    background-color: white;
+}
+
+#poweredBy {
+    font-weight: bold;
+    padding: 10px 40px 10px 0;
+    text-align: start;
+    color: gray;
 }
 
 .git {
