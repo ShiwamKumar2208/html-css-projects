@@ -106,7 +106,7 @@ input, button, form {
 
 .name {
     font-size: medium;
-    margin-top: 20px;
+    margin: 20px 0;
 }
 
 a {

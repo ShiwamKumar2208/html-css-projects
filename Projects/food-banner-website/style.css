@@ -42,7 +42,7 @@ body {
 
 main {
     position: relative;
-    min-height: 100vh;
+    min-height: calc(100dvh - 4dvh);
     overflow: hidden;
 }
 
@@ -213,7 +213,7 @@ main {
     .burger {
         top: 28%;
         left: -20%;
-        scale: 0.4;
+        scale: 0.6;
     }
 
     .tomato-1 {
