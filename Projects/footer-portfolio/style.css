@@ -6,17 +6,13 @@
     box-sizing: border-box;
 }
 
-body {
-    background-color: #101010;
-}
-
 .main {
     display: flex;
     flex-direction: column; 
     text-align: center;
     font-family: "Poppins", sans-serif;
     font-weight: 400;
-    /* background-color: #101010; */
+    background-color: #101010;
 }
 
 .container-links {
