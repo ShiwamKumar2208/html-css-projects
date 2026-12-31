@@ -1,0 +1,149 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #101010;
+}
+
+.main {
+    display: flex;
+    flex-direction: column; 
+    text-align: center;
+    font-family: "Poppins", sans-serif;
+    font-weight: 400;
+    /* background-color: #101010; */
+}
+
+.container-links {
+    display: flex;
+    flex-direction: column;
+    margin: 20px 60px 0 60px;
+}
+
+.row {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.infoLnks {
+    color: white;
+    display: inline-block;
+    min-width: 50%;
+}
+
+.links {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    width: 55px;
+    height: 55px;
+    flex-shrink: 0;
+
+    margin: 10px;
+    font-size: 1.5rem;
+
+    background-color: #101010;
+    color: #e7570c;
+    text-decoration: none;
+
+    border: 2px solid #e7570c;
+    border-radius: 50%;
+
+    cursor: pointer;
+    transition: 0.3s ease;
+
+    transition: 
+        transform 0.3s ease,
+        box-shadow 0.3s ease,
+        color 0.3s ease,
+        background-color 0.3s ease;
+}
+
+.links:hover, .link:focus, .link:active {
+    color: #fff;
+    background-color: #e7570c;
+
+    transform: scale(1.12);
+
+    box-shadow: 
+        0 0 8px #e7570c,
+        0 0 18px #e7570c,
+        0 0 30px rgba(231, 87, 12, 0.5);
+}
+
+.copyMsg {
+    color: white;
+    display: block;
+    margin: 35px 10px;
+    font-weight: bold;
+    white-space: nowrap;
+    font-size: 3.5vw;
+}
+
+.other-links {
+    display: none;
+}
+
+@media screen and (min-width: 600px) {
+    .other-links {
+        display: block;
+        margin-top: 20px;
+    }
+
+    .lnks {
+        position: relative;
+        text-decoration: none;
+        color: #fff;
+        transition: color 0.3s ease;
+        margin: 10px;
+    }
+
+    .lnks::after {
+        content: "";
+        position: absolute;
+        left: 0;
+        bottom: -4px;
+
+        width: 100%;
+        height: 2px;
+        background-color: #e7570c;
+
+        transform: scaleX(0);
+        transform-origin: left;
+        transition: transform 0.3s ease;
+    }
+
+    .lnks:hover {
+        color: #e7570c;
+    }
+
+    .lnks:hover::after {
+        transform: scaleX(1);
+    }
+
+    .container-links {
+        flex-direction: row;
+        justify-content: center;
+    }
+
+    .infoLnks {
+        display: none;
+    }
+
+    .links:hover {
+        color: #fff;
+        background-color: #e7570c;
+    }
+
+    .copyMsg {
+        font-size: 1vw;
+        margin: 20px;
+    }
+}
