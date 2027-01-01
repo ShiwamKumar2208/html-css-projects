@@ -6,6 +6,10 @@
     box-sizing: border-box;
 }
 
+body {
+    background-color: wheat;
+}
+
 .main {
     font-family: "Roboto", sans-serif;
     font-optical-sizing: auto;
@@ -28,18 +32,18 @@
     content: "";
     position: absolute;
     inset: clamp(8px, 2vw, 24px);
-    border: 6px dashed rgb(140, 200, 250);
+    border: 6px dashed rgb(255, 82, 82);
     border-radius: 2%;
     pointer-events: none;
     z-index: 9999;
 }
 
 .lnk {
-    color: white;
+    color: wheat;
     font-weight: bold;
     text-decoration: none;
     padding: 10px 20px;
-    background-color: rgb(140, 200, 250); 
+    background-color: rgb(255, 82, 82); 
     border-radius: 5px;
     min-width: 45vw;
 }
