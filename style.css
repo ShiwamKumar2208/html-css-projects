@@ -39,13 +39,17 @@ body {
 }
 
 .lnk {
-    color: wheat;
+    color: white;
     font-weight: bold;
     text-decoration: none;
     padding: 10px 20px;
     background-color: rgb(255, 82, 82); 
     border-radius: 5px;
     min-width: 45vw;
+}
+
+.lnk:visited {
+    color: wheat;
 }
 
 #first {
